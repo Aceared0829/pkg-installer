@@ -1,6 +1,6 @@
 # pkg-installer
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Arch_Linux-1793d1)](https://archlinux.org)
 [![Built with](https://img.shields.io/badge/GTK4-libadwaita-4a86cf)](https://gnome.org)
 
@@ -366,4 +366,4 @@ No snap (needs apparmor and systemd units — incompatible with "no root"). No A
 
 ## License
 
-MIT
+Project-owned work in this source branch is licensed under [MITNC-1.0](LICENSE). The packaging recipes pinned to v2.2.0 describe that release. Earlier versions remain available under the terms under which they were received.
